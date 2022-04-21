@@ -1,4 +1,4 @@
-# Welcome to the webview-app wiki! :page_facing_up: 
+# Welcome to the webview-app wiki!  
 ## Get started
 ### :one: Requirements
 * Flutter & dart you can follow the installation documentation [here](https://docs.flutter.dev/get-started/install)
@@ -32,11 +32,6 @@ you can customize the application in the file `lib/parameters.dart`.
  - **image** path to your image ex : `assets/logo.png`
 * Open terminal in the project directory and run `flutter pub run flutter_native_splash:create` 
 ## Parameters
-|DIALOG_REJ_TEXT | String |to cancel app exit| 
-|DIALOG_ACC_TEXT | String |to exit the app|
-|DIALOG_TEXT|String| When you click back button and there is no page to go back a dialog box appear to ask to quit the app |
-|--- | String |---|
-|--- | String |---|
 
 |   Parameter	|   Type	|   Default	|   Description	|
 |---	|---	|---	|---	|
